@@ -158,6 +158,18 @@ const DATA_RECORDS: LicenseRow[] = [
     ],
     */
   },
+  {
+    software: "MIB4 Sport Apps - only RoW",
+    vehicles: "911, Taycan, Panamera, Cayenne",
+    primalSop: "CW 25/2026",
+    softwareHref: "/assets/ossn/MIB4_Sport_Apps.txt",
+    /*
+    attachments: [
+      { label: "HTML", href: "/assets/ossn/MIB4_Sport_Apps.html" },
+      { label: "PDF", href: "/assets/ossn/MIB4_Sport_Apps.pdf" },
+    ],
+    */
+  },
 ];
 
 /* Reuse table component */
